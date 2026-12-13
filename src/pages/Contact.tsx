@@ -57,7 +57,7 @@ export default function Contact() {
     } catch {
       toast({
         title: "Couldn't send that",
-        description: "Please email us directly at info@reech.fund.",
+        description: "Please email us directly at talk@syks.co.",
         variant: "destructive",
       });
     } finally {
@@ -262,8 +262,8 @@ export default function Contact() {
                     </div>
                     <div>
                       <p className="font-medium text-foreground mb-1">Email</p>
-                      <a href="mailto:info@reech.fund" className="text-muted-foreground hover:text-primary transition-colors">
-                        info@reech.fund
+                      <a href="mailto:talk@syks.co" className="text-muted-foreground hover:text-primary transition-colors">
+                        talk@syks.co
                       </a>
                     </div>
                   </div>
